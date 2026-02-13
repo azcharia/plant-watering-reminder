@@ -21,6 +21,21 @@
 .env.production
 .env.development
 
+# Temporary/Internal documentation files (not for GitHub)
+PUSH_STATUS_FINAL.md
+SUCCESS_PUSH_COMPLETE.md
+PUSH_TO_AZCHARIA_COMPLETE.md
+PUSH_COMPLETE.md
+FINAL_PUSH_STATUS.md
+FINAL_PUSH_SUCCESS.md
+GITHUB_PUSH_REPORT.md
+GITHUB_SETUP_GUIDE.md
+PRE_PUSH_CHECKLIST.md
+IMPROVEMENTS.md
+SUMMARY.md
+FINAL_REPORT.md
+DOCUMENTATION_INDEX.md
+
 # VS Code related
 .vscode/
 *.code-workspace
